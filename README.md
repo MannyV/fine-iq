@@ -1,23 +1,23 @@
-# Motive Introduces "Dispatch": A Conversational Knowledge Graph to Eliminate Last-50-Feet Delivery Friction.
+# Fine IQ: Your Multimodal Traffic and Parking Fine Dispute Assistant
 
-**Date**: February 20, 2026
+**Date**: March 22, 2026
 
 ### The Problem
 Off-the-shelf routing APIs (Google Maps, Mapbox) only take a driver to the curb. For commercial deliveries, the *real* friction starts after the van parks: finding hidden service entrances, acquiring gate codes, or knowing that the front desk refuses large packages. 
 
-### The FleetIQ Solution
-FleetIQ is an AI-powered, hyper-local knowledge graph built passively through natural language. It allows Delivery Associates (DAs) to log and retrieve complex drop-off instructions using simple voice notes, ensuring that the tribal knowledge of veteran drivers is instantly accessible to the entire DSP fleet, protecting speed metrics and DSP profitability.
+### The Fine IQ Solution
+Fine IQ is an AI-powered assistant that helps you dispute traffic and parking fines. It accepts multimodal inputs (images, voice, text, video) to provide you with the likelihood of winning a dispute and a step-by-step strategy.
 
 ### How it works
-FleetIQ operates directly in the DA's workflow via messaging apps. A DA simply speaks to FleetIQ (e.g., "Building C front door is broken, use the alley"). An LLM parses this unstructured data into a strict spatial database. When the next DA approaches that same complex building, FleetIQ proactively retrieves the structured notes and pushes a clean, hyper-local instruction to their device, eliminating the search time.
+Fine IQ operates via Telegram or a web interface. You simply provide details about your fine (e.g., a photo of the ticket or a voice note explaining the situation). An LLM parses this information and provides a clear, actionable strategy to contest the fine, including a template for your dispute email.
 
 ## FAQ
 
-**How does this improve the DSP's financial outcomes?**
-By reducing the time spent searching for access points, DAs complete their high-intensity SSD blocks faster. This reduces the DSP's variable hourly costs and protects their Scorecard Performance Bonuses (specifically Delivery Success Rate and OTD).
+**How does this help users?**
+Fine IQ simplifies the complex and often stressful process of disputing a fine. By providing a clear strategy and a ready-to-use template, it increases the chances of a successful dispute and saves users time and effort.
 
-**Why will DAs actually use this?**
-Because it requires zero form-filling. DAs simply hold a button and speak. It aligns with the DA's physical momentum, improving the DA experience by removing the frustration of complex urban drops.
+**Why use Fine IQ?**
+It's fast, multimodal, and easy to use. Whether you prefer speaking, typing, or just taking a photo, Fine IQ handles it all, providing nationwide coverage for fine disputes.
 
 ---
 
@@ -25,7 +25,7 @@ Because it requires zero form-filling. DAs simply hold a button and speak. It al
 - **Memory**: Supabase (PostgreSQL + Realtime)
 - **Listener**: Telegram Bot (`gateway.py`)
 - **Brain**: Skill Router (`router.py`)
-- **Skills**: Modular capabilities (`skills/fleetiq.py`)
+- **Skills**: Modular capabilities (`skills/fineiq.py`)
 
 ### 1. Database (Supabase)
 1. Create a new Supabase project.
@@ -57,6 +57,6 @@ python main.py
 
 ## Usage
 1. Open your Telegram Bot.
-2. Send a voice note or message like:
-   > "Building C front door is broken, use the alley"
-3. The bot will extract spatial data and log it in Supabase for future DA routing.
+2. Send a photo of your ticket or a voice note like:
+   > "I got a ticket for parking on Main St, but the sign was covered by a tree."
+3. The bot will analyze the situation and provide your dispute strategy.
