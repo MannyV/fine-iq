@@ -1,6 +1,6 @@
 # Fine IQ: Your Multimodal Traffic and Parking Fine Dispute Assistant
 
-**Date**: March 22, 2026
+**Date**: March 23, 2026
 
 ### The Problem
 Off-the-shelf routing APIs (Google Maps, Mapbox) only take a driver to the curb. For commercial deliveries, the *real* friction starts after the van parks: finding hidden service entrances, acquiring gate codes, or knowing that the front desk refuses large packages. 
